@@ -1,0 +1,33 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tutor Lesson Writer</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><p class="eyebrow">Lesson plans parents say yes to</p><h1>AI Tutor Lesson Writer</h1>
+<p>Turn a subject, level, and goal into a clear four-week lesson plan with honest monthly pricing — ready to send to a student or parent.</p></div>
+<div class="actions"><button class="primary" id="copyBtn">Copy selected plan</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Plan readiness</span><strong id="statScore">–</strong></div>
+<div class="card"><span>Monthly cost</span><strong id="statPrice">–</strong></div>
+<div class="card"><span>Study hours / month</span><strong id="statHours">–</strong></div>
+<div class="card"><span>Copies made</span><strong id="statCopies">0</strong></div></section>
+<section class="toolbar"><div id="presets"></div></section>
+<main>
+<section class="panel"><h2>Lesson details</h2>
+<div class="grid2"><label>Tutor name<input id="tutor" type="text"></label>
+<label>Student first name<input id="student" type="text"></label></div>
+<div class="grid2"><label>Subject<input id="subject" type="text"></label>
+<label>Current level<input id="level" type="text"></label></div>
+<label>Goal<input id="goal" type="text"></label>
+<div class="grid2"><label>Minutes per session<input id="minutes" type="number" min="15" step="15"></label>
+<label>Sessions per week<input id="sessions" type="number" min="1" max="7" step="1"></label></div>
+<div class="grid2"><label>Price per session ($)<input id="price" type="number" min="0" step="0.5"></label>
+<label>Monthly discount (%)<input id="discount" type="number" min="0" max="100" step="1"></label></div>
+<label>Focus of the first month<input id="focus" type="text"></label>
+<label>Homework between sessions<input id="homework" type="text"></label>
+<h3>Plan checklist</h3><ul id="checklist"></ul></section>
+<section><aside class="panel preview"><h2 id="previewTitle">Preview</h2><p id="previewText" class="bubble"></p>
+<p class="meta" id="previewMeta"></p><p id="copyNote" class="note"></p></aside>
+<div id="variants"></div></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>

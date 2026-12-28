@@ -1,0 +1,26 @@
+/* Built by @frenkiofficial — https://github.com/frenkiofficial */
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#f5f4fa;color:#1d1b33}
+header{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding:36px clamp(18px,5vw,64px) 10px}
+h1{margin:4px 0 8px;font-size:clamp(28px,4vw,44px);letter-spacing:-.02em}header p{max-width:680px;color:#64607e;line-height:1.55;margin:0}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:#5a4fcf}
+.actions{display:flex;gap:10px;flex-wrap:wrap}button{border:1px solid #ddd9f2;background:#fff;color:#1d1b33;padding:11px 16px;border-radius:999px;cursor:pointer;font-weight:600}
+button:hover{border-color:#5a4fcf}button.primary{background:#4438b8;border-color:#4438b8;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px clamp(18px,5vw,64px) 6px}
+.card,.panel{background:#fff;border:1px solid #ddd9f2;border-radius:18px;padding:18px;box-shadow:0 8px 28px rgba(20,40,30,.05)}
+.card span{display:block;color:#64607e;font-size:13px;margin-bottom:6px}.card strong{font-size:26px}
+.toolbar{padding:16px clamp(18px,5vw,64px) 4px}#presets{display:flex;gap:10px;flex-wrap:wrap}
+#presets button.active{background:#1d1b33;color:#fff;border-color:#1d1b33}
+main{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px clamp(18px,5vw,64px) 30px;align-items:start}
+h2{margin:0 0 16px;font-size:20px}h3{margin:22px 0 8px;font-size:15px}
+label{display:block;font-size:13px;font-weight:600;color:#64607e;margin-bottom:14px}
+input,select{display:block;width:100%;margin-top:6px;padding:11px 12px;border:1px solid #ddd9f2;border-radius:12px;font:inherit;color:#1d1b33;background:#fff}
+input:focus,select:focus{outline:2px solid #eceaff;border-color:#5a4fcf}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#checklist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;font-size:14px}
+#checklist li{color:#9a9a8a}#checklist li.ok{color:#4438b8;font-weight:600}
+.preview{background:#eceaff}.bubble{white-space:pre-wrap;line-height:1.65;background:#fff;border:1px solid #ddd9f2;border-radius:16px 16px 16px 4px;padding:16px;margin:0}
+.meta{color:#64607e;font-size:13px}.note{color:#4438b8;font-weight:600;min-height:20px}
+#variants{display:grid;gap:12px;margin-top:14px}.variant{text-align:left;border-radius:16px;padding:16px;line-height:1.55;font-weight:400;white-space:pre-wrap}
+.variant b{display:block;margin-bottom:6px}.variant.active{border-color:#4438b8;box-shadow:0 0 0 2px #eceaff}
+footer{text-align:center;padding:8px 16px 34px;color:#64607e}footer a{color:#4438b8;font-weight:700}
+@media(max-width:820px){header,main{grid-template-columns:1fr;display:grid}.stats{grid-template-columns:1fr 1fr}.grid2,#checklist{grid-template-columns:1fr}}
